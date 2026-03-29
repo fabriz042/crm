@@ -1,0 +1,9 @@
+django
+djangorestframework
+django-cors-headers
+django-filter
+factory-boy
+drf-flex-fields
+django-filter
+environs
+psycopg2-binary
